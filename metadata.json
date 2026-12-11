@@ -1,0 +1,6 @@
+{
+  "name": "Parador Hotels & Resorts Management",
+  "description": "Company Profile & Backend CMS Parador Hotels & Resorts Management — Mengelola unit hotel, paket MICE & acara, artikel berita, galeri, dan laporan PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
